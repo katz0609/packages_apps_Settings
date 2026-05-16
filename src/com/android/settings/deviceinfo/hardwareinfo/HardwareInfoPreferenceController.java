@@ -142,10 +142,10 @@ public class HardwareInfoPreferenceController extends BasePreferenceController {
 
     @Override
     public void updateState(Preference preference) {
-        if (PixelPropsUtils.isCustomForkBuild()) {
-            preference.setVisible(false);
-            return;
-        }
+    //     if (PixelPropsUtils.isCustomForkBuild()) {
+    //         preference.setVisible(false);
+    //         return;
+    //     }
 
         super.updateState(preference);
         if (!(preference instanceof LayoutPreference)) return;
